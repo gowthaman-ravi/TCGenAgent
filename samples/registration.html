@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Registration</title>
+</head>
+<body>
+    <form id="registrationForm" action="/api/register" method="POST">
+        <h2>Create Account</h2>
+
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username"
+               minlength="3" maxlength="20" required
+               pattern="[a-zA-Z0-9_]+"
+               placeholder="e.g. john_doe">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required
+               placeholder="you@example.com">
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password"
+               minlength="8" maxlength="64" required
+               pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}"
+               title="Must contain uppercase, lowercase, and a number">
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" name="confirmPassword" required>
+
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" min="13" max="120">
+
+        <label for="country">Country</label>
+        <select id="country" name="country" required>
+            <option value="">-- Select --</option>
+            <option value="US">United States</option>
+            <option value="IN">India</option>
+            <option value="UK">United Kingdom</option>
+            <option value="DE">Germany</option>
+        </select>
+
+        <label>
+            <input type="checkbox" id="terms" name="terms" required>
+            I agree to the Terms of Service
+        </label>
+
+        <label>
+            <input type="checkbox" id="newsletter" name="newsletter">
+            Subscribe to newsletter (optional)
+        </label>
+
+        <button type="submit" id="submitBtn">Register</button>
+        <button type="reset" id="resetBtn">Clear</button>
+
+        <div id="errorMessage" class="error" style="display:none;"></div>
+        <div id="successMessage" class="success" style="display:none;"></div>
+    </form>
+</body>
+</html>

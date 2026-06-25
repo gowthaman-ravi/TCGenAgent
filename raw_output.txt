@@ -1,0 +1,681 @@
+```json
+[
+  {
+    "id": 1,
+    "title": "Happy Path - Valid Data",
+    "category": "Happy Path",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "john_doe",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "john@example.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "SecurePass1",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "action": "fill",
+        "target": "#confirmPassword",
+        "value": "SecurePass1",
+        "description": "Confirm password"
+      },
+      {
+        "step": 5,
+        "action": "fill",
+        "target": "#age",
+        "value": "25",
+        "description": "Enter age"
+      },
+      {
+        "step": 6,
+        "action": "select",
+        "target": "#country",
+        "value": "IN",
+        "description": "Select country"
+      }
+    ],
+    "expected": "Form submission successful with valid data"
+  },
+  {
+    "id": 2,
+    "title": "Negative Path - Username Too Short",
+    "category": "Negative Tests",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "jo",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "john@example.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "SecurePass1",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "action": "fill",
+        "target": "#confirmPassword",
+        "value": "SecurePass1",
+        "description": "Confirm password"
+      },
+      {
+        "step": 5,
+        "action": "fill",
+        "target": "#age",
+        "value": "25",
+        "description": "Enter age"
+      },
+      {
+        "step": 6,
+        "action": "select",
+        "target": "#country",
+        "value": "IN",
+        "description": "Select country"
+      }
+    ],
+    "expected": "Form submission fails due to username being too short"
+  },
+  {
+    "id": 3,
+    "title": "Negative Path - Username Too Long",
+    "category": "Negative Tests",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "abcdefghijklmnopqrstuvwxyz",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "john@example.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "SecurePass1",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "action": "fill",
+        "target": "#confirmPassword",
+        "value": "SecurePass1",
+        "description": "Confirm password"
+      },
+      {
+        "step": 5,
+        "action": "fill",
+        "target": "#age",
+        "value": "25",
+        "description": "Enter age"
+      },
+      {
+        "step": 6,
+        "action": "select",
+        "target": "#country",
+        "value": "IN",
+        "description": "Select country"
+      }
+    ],
+    "expected": "Form submission fails due to username being too long"
+  },
+  {
+    "id": 4,
+    "title": "Negative Path - Invalid Email Format",
+    "category": "Negative Tests",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "john_doe",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "johnexample.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "SecurePass1",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "action": "fill",
+        "target": "#confirmPassword",
+        "value": "SecurePass1",
+        "description": "Confirm password"
+      },
+      {
+        "step": 5,
+        "action": "fill",
+        "target": "#age",
+        "value": "25",
+        "description": "Enter age"
+      },
+      {
+        "step": 6,
+        "action": "select",
+        "target": "#country",
+        "value": "IN",
+        "description": "Select country"
+      }
+    ],
+    "expected": "Form submission fails due to invalid email format"
+  },
+  {
+    "id": 5,
+    "title": "Negative Path - Empty Password",
+    "category": "Negative Tests",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "john_doe",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "john@example.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "action": "fill",
+        "target": "#confirmPassword",
+        "value": "SecurePass1",
+        "description": "Confirm password"
+      },
+      {
+        "step": 5,
+        "action": "fill",
+        "target": "#age",
+        "value": "25",
+        "description": "Enter age"
+      },
+      {
+        "step": 6,
+        "action": "select",
+        "target": "#country",
+        "value": "IN",
+        "description": "Select country"
+      }
+    ],
+    "expected": "Form submission fails due to empty password"
+  },
+  {
+    "id": 6,
+    "title": "Negative Path - Weak Password",
+    "category": "Negative Tests",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "john_doe",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "john@example.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "weakpass",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "action": "fill",
+        "target": "#confirmPassword",
+        "value": "weakpass",
+        "description": "Confirm password"
+      },
+      {
+        "step": 5,
+        "action": "fill",
+        "target": "#age",
+        "value": "25",
+        "description": "Enter age"
+      },
+      {
+        "step": 6,
+        "action": "select",
+        "target": "#country",
+        "value": "IN",
+        "description": "Select country"
+      }
+    ],
+    "expected": "Form submission fails due to weak password"
+  },
+  {
+    "id": 7,
+    "title": "Negative Path - Confirm Password Mismatch",
+    "category": "Negative Tests",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "john_doe",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "john@example.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "SecurePass1",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "action": "fill",
+        "target": "#confirmPassword",
+        "value": "SecurePass2",
+        "description": "Confirm password"
+      },
+      {
+        "step": 5,
+        "action": "fill",
+        "target": "#age",
+        "value": "25",
+        "description": "Enter age"
+      },
+      {
+        "step": 6,
+        "action": "select",
+        "target": "#country",
+        "value": "IN",
+        "description": "Select country"
+      }
+    ],
+    "expected": "Form submission fails due to mismatched confirm password"
+  },
+  {
+    "id": 8,
+    "title": "Negative Path - Age Below Minimum",
+    "category": "Negative Tests",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "john_doe",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "john@example.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "SecurePass1",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "action": "fill",
+        "target": "#confirmPassword",
+        "value": "SecurePass1",
+        "description": "Confirm password"
+      },
+      {
+        "step": 5,
+        "action": "fill",
+        "target": "#age",
+        "value": "12",
+        "description": "Enter age"
+      },
+      {
+        "step": 6,
+        "action": "select",
+        "target": "#country",
+        "value": "IN",
+        "description": "Select country"
+      }
+    ],
+    "expected": "Form submission fails due to age below minimum"
+  },
+  {
+    "id": 9,
+    "title": "Negative Path - Age Above Maximum",
+    "category": "Negative Tests",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "john_doe",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "john@example.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "SecurePass1",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "action": "fill",
+        "target": "#confirmPassword",
+        "value": "SecurePass1",
+        "description": "Confirm password"
+      },
+      {
+        "step": 5,
+        "action": "fill",
+        "target": "#age",
+        "value": "121",
+        "description": "Enter age"
+      },
+      {
+        "step": 6,
+        "action": "select",
+        "target": "#country",
+        "value": "IN",
+        "description": "Select country"
+      }
+    ],
+    "expected": "Form submission fails due to age above maximum"
+  },
+  {
+    "id": 10,
+    "title": "Negative Path - Empty Country Selection",
+    "category": "Negative Tests",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "john_doe",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "john@example.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "SecurePass1",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "action": "fill",
+        "target": "#confirmPassword",
+        "value": "SecurePass1",
+        "description": "Confirm password"
+      },
+      {
+        "step": 5,
+        "action": "fill",
+        "target": "#age",
+        "value": "25",
+        "description": "Enter age"
+      },
+      {
+        "step": 6,
+        "action": "select",
+        "target": "#country",
+        "value": "",
+        "description": "Select country"
+      }
+    ],
+    "expected": "Form submission fails due to empty country selection"
+  },
+  {
+    "id": 11,
+    "title": "Boundary Test - Minimum Username Length",
+    "category": "Boundary Tests",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "jo",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "john@example.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "SecurePass1",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "action": "fill",
+        "target": "#confirmPassword",
+        "value": "SecurePass1",
+        "description": "Confirm password"
+      },
+      {
+        "step": 5,
+        "action": "fill",
+        "target": "#age",
+        "value": "25",
+        "description": "Enter age"
+      },
+      {
+        "step": 6,
+        "action": "select",
+        "target": "#country",
+        "value": "IN",
+        "description": "Select country"
+      }
+    ],
+    "expected": "Form submission successful with minimum username length"
+  },
+  {
+    "id": 12,
+    "title": "Boundary Test - Maximum Username Length",
+    "category": "Boundary Tests",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "abcdefghijklmnopqrstuvwxyz",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "john@example.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "SecurePass1",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "action": "fill",
+        "target": "#confirmPassword",
+        "value": "SecurePass1",
+        "description": "Confirm password"
+      },
+      {
+        "step": 5,
+        "action": "fill",
+        "target": "#age",
+        "value": "25",
+        "description": "Enter age"
+      },
+      {
+        "step": 6,
+        "action": "select",
+        "target": "#country",
+        "value": "IN",
+        "description": "Select country"
+      }
+    ],
+    "expected": "Form submission successful with maximum username length"
+  },
+  {
+    "id": 13,
+    "title": "Boundary Test - Minimum Age",
+    "category": "Boundary Tests",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "john_doe",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "john@example.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "SecurePass1",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "action": "fill",
+        "target": "#confirmPassword",
+        "value": "SecurePass1",
+        "description": "Confirm password"
+      },
+      {
+        "step": 5,
+        "action": "fill",
+        "target": "#age",
+        "value": "13",
+        "description": "Enter age"
+      },
+      {
+        "step": 6,
+        "action": "select",
+        "target": "#country",
+        "value": "IN",
+        "description": "Select country"
+      }
+    ],
+    "expected": "Form submission successful with minimum age"
+  },
+  {
+    "id": 14,
+    "title": "Boundary Test - Maximum Age",
+    "category": "Boundary Tests",
+    "steps": [
+      {
+        "step": 1,
+        "action": "fill",
+        "target": "#username",
+        "value": "john_doe",
+        "description": "Enter username"
+      },
+      {
+        "step": 2,
+        "action": "fill",
+        "target": "#email",
+        "value": "john@example.com",
+        "description": "Enter email address"
+      },
+      {
+        "step": 3,
+        "action": "fill",
+        "target": "#password",
+        "value": "SecurePass1",
+        "description": "Enter password"
+      },
+      {
+        "step": 4,
+        "

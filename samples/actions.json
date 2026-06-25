@@ -1,0 +1,60 @@
+{
+  "page": "registration.html",
+  "description": "User registration flow",
+  "actions": [
+    {
+      "step": 1,
+      "action": "fill",
+      "target": "#username",
+      "value": "john_doe",
+      "description": "Enter username"
+    },
+    {
+      "step": 2,
+      "action": "fill",
+      "target": "#email",
+      "value": "john@example.com",
+      "description": "Enter email address"
+    },
+    {
+      "step": 3,
+      "action": "fill",
+      "target": "#password",
+      "value": "SecurePass1",
+      "description": "Enter password"
+    },
+    {
+      "step": 4,
+      "action": "fill",
+      "target": "#confirmPassword",
+      "value": "SecurePass1",
+      "description": "Confirm password"
+    },
+    {
+      "step": 5,
+      "action": "fill",
+      "target": "#age",
+      "value": "25",
+      "description": "Enter age"
+    },
+    {
+      "step": 6,
+      "action": "select",
+      "target": "#country",
+      "value": "IN",
+      "description": "Select country"
+    },
+    {
+      "step": 7,
+      "action": "check",
+      "target": "#terms",
+      "description": "Accept terms of service"
+    },
+    {
+      "step": 8,
+      "action": "click",
+      "target": "#submitBtn",
+      "description": "Submit registration form"
+    }
+  ]
+}
